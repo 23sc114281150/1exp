@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: inventree\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-16 01:47+0000\n"
-"PO-Revision-Date: 2026-08-16 01:50\n"
+"PO-Revision-Date: 2026-08-17 22:53\n"
 "Last-Translator: \n"
 "Language-Team: Portuguese, Brazilian\n"
 "Language: pt_BR\n"
@@ -6946,11 +6946,11 @@ msgstr "Arredondar para cima a quantidade de produção necessária para o múlt
 
 #: part/models.py:4023 part/serializers.py:1722
 msgid "Piece Count"
-msgstr ""
+msgstr "Quantidade de peças"
 
 #: part/models.py:4025 part/serializers.py:1724
 msgid "Number of pieces required (for cut-to-length items). Total material = quantity x piece_count."
-msgstr ""
+msgstr "Número de peças necessárias (para itens cortados sob medida). Material total = quantidade x quantidade_de_peças."
 
 #: part/models.py:4034
 msgid "BOM item reference"
