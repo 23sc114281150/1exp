@@ -8,7 +8,7 @@ msgstr ""
 "Language: pt\n"
 "Project-Id-Version: inventree\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-08-15 23:48\n"
+"PO-Revision-Date: 2026-08-19 07:06\n"
 "Last-Translator: \n"
 "Language-Team: Portuguese, Brazilian\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -56,7 +56,7 @@ msgstr "Duplicar"
 
 #: lib/components/RowActions.tsx:56
 #: src/components/items/ActionDropdown.tsx:248
-#: src/components/nav/PageDetail.tsx:60
+#: src/components/nav/PageDetail.tsx:63
 msgid "Edit"
 msgstr "Editar"
 
@@ -2233,7 +2233,7 @@ msgstr "Adicionar nova linha"
 #: src/components/forms/fields/TreeField.tsx:328
 #: src/components/render/Instance.tsx:145
 #: src/components/render/ModelHoverCard.tsx:73
-#: src/components/tables/InvenTreeTable.tsx:810
+#: src/components/tables/InvenTreeTable.tsx:898
 msgid "View details"
 msgstr "Ver detalhes"
 
@@ -2656,7 +2656,7 @@ msgid "No items"
 msgstr "Nenhum item"
 
 #: src/components/items/TransferList.tsx:161
-#: src/components/render/Stock.tsx:97
+#: src/components/render/Stock.tsx:98
 #: src/components/tables/ColumnRenderers.tsx:265
 #: src/components/tables/PartStockCell.tsx:85
 #: src/pages/part/PartDetail.tsx:575
@@ -2915,6 +2915,23 @@ msgstr "Existem migrações pendentes no banco de dados."
 msgid "Learn more about {code}"
 msgstr "Saiba mais sobre {code}"
 
+#. placeholder {0}: navigation.position.current
+#. placeholder {1}: navigation.position.total
+#: src/components/nav/DetailNavigation.tsx:37
+msgid "{0} of {1}"
+msgstr ""
+
+#: src/components/nav/DetailNavigation.tsx:40
+#: src/components/nav/DetailNavigation.tsx:48
+msgid "Previous"
+msgstr ""
+
+#: src/components/nav/DetailNavigation.tsx:53
+#: src/components/nav/DetailNavigation.tsx:61
+#: src/components/wizards/ImportPartWizard.tsx:511
+msgid "Next"
+msgstr "Próximo"
+
 #: src/components/nav/Header.tsx:63
 #: src/components/nav/Header.tsx:70
 msgid "Open search"
@@ -3118,7 +3135,7 @@ msgstr "Erro ao carregar notificações."
 #~ msgid "Edit {title}"
 #~ msgstr "Edit {title}"
 
-#: src/components/nav/PageDetail.tsx:263
+#: src/components/nav/PageDetail.tsx:265
 msgid "Primary Action"
 msgstr "Ação principal"
 
@@ -3214,24 +3231,24 @@ msgstr "Anexos"
 msgid "Notes"
 msgstr "Anotações"
 
-#: src/components/panels/PanelGroup.tsx:278
+#: src/components/panels/PanelGroup.tsx:281
 msgid "Plugin Provided"
 msgstr "Plugin fornecido"
 
-#: src/components/panels/PanelGroup.tsx:299
+#: src/components/panels/PanelGroup.tsx:302
 msgid "You have unsaved changes, are you sure you want to navigate away from this panel?"
 msgstr "Você tem alterações não salvas, tem certeza que deseja sair desse painel?"
 
 #. placeholder {0}: panel.name
-#: src/components/panels/PanelGroup.tsx:349
+#: src/components/panels/PanelGroup.tsx:352
 msgid "Navigate to panel {0}"
 msgstr "Ir para o painel {0}"
 
-#: src/components/panels/PanelGroup.tsx:409
+#: src/components/panels/PanelGroup.tsx:412
 msgid "Collapse panels"
 msgstr "Recolher painéis"
 
-#: src/components/panels/PanelGroup.tsx:409
+#: src/components/panels/PanelGroup.tsx:412
 msgid "Expand panels"
 msgstr "Expandir painéis"
 
@@ -3513,9 +3530,9 @@ msgstr "Detalhes"
 msgid "Category"
 msgstr "Categoria"
 
-#: src/components/render/Stock.tsx:36
-#: src/components/render/Stock.tsx:109
-#: src/components/render/Stock.tsx:127
+#: src/components/render/Stock.tsx:37
+#: src/components/render/Stock.tsx:112
+#: src/components/render/Stock.tsx:137
 #: src/components/tables/ColumnRenderers.tsx:385
 #: src/components/tables/ColumnRenderers.tsx:394
 #: src/components/tables/Filter.tsx:507
@@ -3539,7 +3556,7 @@ msgstr "Categoria"
 msgid "Location"
 msgstr "Localização"
 
-#: src/components/render/Stock.tsx:94
+#: src/components/render/Stock.tsx:95
 #: src/forms/StockForms.tsx:680
 #: src/pages/stock/StockDetail.tsx:657
 #: src/pages/stock/StockDetailsPanel.tsx:135
@@ -3549,7 +3566,7 @@ msgstr "Localização"
 msgid "Serial Number"
 msgstr "Número de série"
 
-#: src/components/render/Stock.tsx:99
+#: src/components/render/Stock.tsx:100
 #: src/components/wizards/OrderPartsWizard.tsx:389
 #: src/forms/BomForms.tsx:42
 #: src/forms/BuildForms.tsx:283
@@ -3583,7 +3600,7 @@ msgstr "Número de série"
 msgid "Quantity"
 msgstr "Quantidade"
 
-#: src/components/render/Stock.tsx:112
+#: src/components/render/Stock.tsx:115
 #: src/forms/BuildForms.tsx:384
 #: src/forms/BuildForms.tsx:467
 #: src/forms/BuildForms.tsx:542
@@ -4374,24 +4391,24 @@ msgstr "Salvar filtros"
 #~ msgid "Select from the available filters"
 #~ msgstr "Select from the available filters"
 
-#: src/components/tables/InvenTreeTable.tsx:53
-#: src/components/tables/InvenTreeTable.tsx:585
+#: src/components/tables/InvenTreeTable.tsx:59
+#: src/components/tables/InvenTreeTable.tsx:652
 msgid "No records found"
 msgstr "Nenhum registro encontrado"
 
-#: src/components/tables/InvenTreeTable.tsx:167
+#: src/components/tables/InvenTreeTable.tsx:187
 msgid "Error loading table options"
 msgstr "Erro ao carregar as opções da tabela"
 
-#: src/components/tables/InvenTreeTable.tsx:630
+#: src/components/tables/InvenTreeTable.tsx:697
 msgid "Server returned incorrect data type"
 msgstr "O servidor retornou um tipo de dado incorreto"
 
-#: src/components/tables/InvenTreeTable.tsx:663
+#: src/components/tables/InvenTreeTable.tsx:730
 msgid "Error loading table data"
 msgstr "Erro ao carregar os dados da tabela"
 
-#: src/components/tables/InvenTreeTable.tsx:813
+#: src/components/tables/InvenTreeTable.tsx:901
 msgid "View {model}"
 msgstr "Ver {model}"
 
@@ -4899,10 +4916,6 @@ msgstr "Criar parâmetros"
 #: src/components/wizards/ImportPartWizard.tsx:493
 msgid "Create initial stock for the imported part."
 msgstr "Criar estoque inicial para a peça importada."
-
-#: src/components/wizards/ImportPartWizard.tsx:511
-msgid "Next"
-msgstr "Próximo"
 
 #: src/components/wizards/ImportPartWizard.tsx:540
 #: src/pages/part/PartDetail.tsx:648
@@ -5625,11 +5638,11 @@ msgstr "Quantidade de componentes necessária"
 
 #: src/forms/BomForms.tsx:46
 msgid "Piece Count"
-msgstr ""
+msgstr "Quantidade de peças"
 
 #: src/forms/BomForms.tsx:47
 msgid "Number of pieces required (for cut-to-length items). Total material = quantity × piece_count."
-msgstr ""
+msgstr "Número de peças necessárias (para itens cortados sob medida). Material total = quantidade × quantidade_de_peças."
 
 #: src/forms/BomForms.tsx:127
 msgid "Substitute Part"
